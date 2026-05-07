@@ -32,6 +32,7 @@ body {
     background-color: var(--bg-main);
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
+    word-break: keep-all; /* Prevent awkward word breaks in Korean */
 }
 
 /* Typography */
@@ -40,6 +41,11 @@ h1, h2, h3 {
     line-height: 1.1;
     letter-spacing: -0.02em;
     text-transform: uppercase;
+}
+
+p {
+    word-break: keep-all;
+    overflow-wrap: break-word;
 }
 
 a {
@@ -284,24 +290,24 @@ header.scrolled .nav-links a {
 
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(12, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 1.5rem;
+    align-items: stretch; /* Ensure cards in same row have same height */
 }
 
 .card {
-    grid-column: span 4;
     background: white;
     padding: 3rem;
     border: var(--border);
-    border-radius: 0; /* Structured like ref */
+    border-radius: 0;
     transition: var(--transition);
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    height: 100%; /* Fill the grid cell */
 }
 
-/* Bento Style Variations */
-.card.large { grid-column: span 8; }
+/* Remove Bento Style Variations as requested for uniform alignment */
+.card.large { grid-column: auto; }
 .card.dark { background: var(--bg-dark); color: white; border: none; }
 
 .card:hover {
