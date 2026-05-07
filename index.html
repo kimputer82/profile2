@@ -6,9 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio | Educator & Creative Professional</title>
     <meta name="description" content="미래를 설계하는 교육자, 나의 교육 철학과 경력을 소개하는 포트폴리오입니다.">
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <link rel="stylesheet" href="style.css">
@@ -38,12 +37,17 @@
 
     <!-- Hero Section -->
     <section class="hero" id="hero">
-        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
-            alt="Hero Background" class="hero-img">
-        <div class="hero-content">
-            <h1>함께 성장하는 즐거움,<br>미래를 바라보는 교육</h1>
-            <p>아이들의 잠재력을 깨우고 함께 꿈을 그려나가는 교육자입니다.</p>
-            <a href="#about" class="btn btn-primary">더 알아보기</a>
+        <div class="hero-grid">
+            <div class="hero-content reveal">
+                <h1>Leading <span style="color: var(--primary);">Future</span><br>Education.</h1>
+                <p>아이들의 잠재력을 깨우고 함께 꿈을 그려나가는 교육의 오퍼레이팅 시스템을 구축합니다.</p>
+                <div class="hero-btns">
+                    <a href="#about" class="btn btn-primary">Start Journey</a>
+                    <a href="#projects" class="btn" style="color: white; border: 1px solid white; margin-left: 1rem;">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-image-side" style="background-image: url('https://images.unsplash.com/photo-1524178232363-1fb28f74b671?auto=format&fit=crop&w=1200&q=80');">
+            </div>
         </div>
     </section>
 
@@ -71,27 +75,49 @@
 
     <!-- Card Sections -->
     <!-- Major Experience -->
-    <section class="section" id="experience" style="background-color: var(--bg-alt);">
+    <section class="section" id="experience" style="background-color: var(--bg-dark); color: white;">
         <div class="container">
             <div class="section-title reveal">
-                <h2>주요 경력</h2>
+                <h2 style="color: white;">Career.</h2>
                 <div class="underline"></div>
             </div>
             <div class="card-grid">
-                <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="briefcase"></i></div>
-                    <h3>인천 단봉초등학교 정교사</h3>
-                    <p>2026 - 현재 | 교과 지도 및 학생 생활 지도, <br>교내 정보화 부장 역임</p>
+                <div class="card dark large reveal">
+                    <div>
+                        <div class="card-icon"><i data-lucide="briefcase"></i></div>
+                        <h3>인천 단봉초등학교 정교사</h3>
+                        <p>2026 - 현재 | 교과 지도 및 학생 생활 지도, 교내 정보화 부장 역임</p>
+                    </div>
                 </div>
-                <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="graduation-cap"></i></div>
-                    <h3>춘천교육대학교 졸업</h3>
-                    <p>실과교육과 학사, AI 교육과 석사, <br>컴퓨터교육과 박사 재학 중</p>
+                <div class="card dark reveal">
+                    <div>
+                        <div class="card-icon"><i data-lucide="award"></i></div>
+                        <h3>AI 디지털 교육 전문성</h3>
+                        <p>2025 AI 디지털 교육 유공교원 / 2025 AI 디지털 교육 글로벌연수 참여</p>
+                    </div>
                 </div>
-                <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="award"></i></div>
-                    <h3>AI 디지털 교육 전문성</h3>
-                    <p>2025 AI 디지털 교육 유공교원 / <br>2025 AI 디지털 교육 글로벌연수 참여</p>
+                <div class="card dark reveal">
+                    <div>
+                        <div class="card-icon"><i data-lucide="graduation-cap"></i></div>
+                        <h3>춘천교육대학교</h3>
+                        <p>실과교육과 학사, AI 교육과 석사, 컴퓨터교육과 박사 재학 중</p>
+                    </div>
+                </div>
+                <div class="card dark large reveal">
+                    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+                        <div>
+                            <h3 style="font-size: 3rem; margin-bottom: 0;">10+</h3>
+                            <p>Years of Teaching</p>
+                        </div>
+                        <div>
+                            <h3 style="font-size: 3rem; margin-bottom: 0;">500+</h3>
+                            <p>Students Impacted</p>
+                        </div>
+                        <div>
+                            <h3 style="font-size: 3rem; margin-bottom: 0;">20+</h3>
+                            <p>Projects Led</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -101,19 +127,23 @@
     <section class="section" id="projects">
         <div class="container">
             <div class="section-title reveal">
-                <h2>특색 사업</h2>
+                <h2>Impact.</h2>
                 <div class="underline"></div>
             </div>
             <div class="card-grid">
-                <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="cpu"></i></div>
-                    <h3>AI 융합 교육 프로젝트</h3>
-                    <p>인공지능 도구를 활용한 창의적 문제 해결 능력 <br>배양 프로그램 기획 및 운영</p>
+                <div class="card large reveal" style="border-top: 8px solid var(--primary);">
+                    <div>
+                        <div class="card-icon"><i data-lucide="cpu"></i></div>
+                        <h3>AI 융합 교육 프로젝트</h3>
+                        <p>인공지능 도구를 활용한 창의적 문제 해결 능력 배양 프로그램 기획 및 운영. 생성형 AI를 활용한 프로젝트 기반 학습(PBL)을 선도합니다.</p>
+                    </div>
                 </div>
-                <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="bot"></i></div>
-                    <h3>피지컬 AI 교육 프로젝트</h3>
-                    <p>레고 스파이크 프라임 및 마이크로비트 + <br>허스키 렌즈를 활용한 피지컬 AI 원리 이해</p>
+                <div class="card reveal" style="background: var(--secondary);">
+                    <div>
+                        <div class="card-icon" style="background: rgba(0,0,0,0.1);"><i data-lucide="bot"></i></div>
+                        <h3>Physical AI</h3>
+                        <p>레고 스파이크 프라임 및 마이크로비트 + 허스키 렌즈를 활용한 피지컬 AI 원리 이해.</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -123,24 +153,30 @@
     <section class="section" id="management" style="background-color: var(--bg-alt);">
         <div class="container">
             <div class="section-title reveal">
-                <h2>학급 경영</h2>
+                <h2>Culture.</h2>
                 <div class="underline"></div>
             </div>
             <div class="card-grid">
                 <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="users"></i></div>
-                    <h3>민주적인 학급 자치</h3>
-                    <p>학생들이 스스로 학급 규칙을 정하고 <br>실천하는 자치 활동 강화</p>
+                    <div>
+                        <div class="card-icon"><i data-lucide="users"></i></div>
+                        <h3>민주적인 학급 자치</h3>
+                        <p>학생들이 스스로 학급 규칙을 정하고 실천하는 자치 활동 강화</p>
+                    </div>
+                </div>
+                <div class="card large reveal">
+                    <div>
+                        <div class="card-icon"><i data-lucide="layout"></i></div>
+                        <h3>Digital Operating System</h3>
+                        <p>온라인 학급 경영 사이트를 활용한 학급 운영 체제 구성 및 학습 몰입도를 높이는 디지털 포트폴리오 관리.</p>
+                    </div>
                 </div>
                 <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="layout"></i></div>
-                    <h3>디지털 기반 학급 경영</h3>
-                    <p>온라인 학급 경영 사이트를 활용한 <br>학급 운영 체제 구성</p>
-                </div>
-                <div class="card reveal">
-                    <div class="card-icon"><i data-lucide="layout"></i></div>
-                    <h3>체계적인 환경 구성</h3>
-                    <p>학습 몰입도를 높이는 교실 환경과 <br>디지털 포트폴리오 관리</p>
+                    <div>
+                        <div class="card-icon"><i data-lucide="layout"></i></div>
+                        <h3>체계적인 환경 구성</h3>
+                        <p>학습 몰입도를 높이는 교실 환경과 디지털 포트폴리오 관리</p>
+                    </div>
                 </div>
             </div>
         </div>
@@ -175,10 +211,26 @@
         </div>
     </section>
 
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--bg-dark); color: white; text-align: center; padding: 8rem 0;">
+        <div class="container reveal">
+            <h2 style="font-size: clamp(3rem, 10vw, 8rem); margin-bottom: 2rem; color: white;">Ready for<br><span style="color: var(--primary);">Impact?</span></h2>
+            <a href="#contact" class="btn btn-primary" style="padding: 1.5rem 4rem; font-size: 1.2rem;">Get in Touch</a>
+        </div>
+    </section>
+
     <!-- Footer -->
-    <footer style="padding: 3rem 0; border-top: 1px solid rgba(0,0,0,0.05); text-align: center; background: white;">
+    <footer style="padding: 5rem 0; background: var(--bg-dark); color: white; border-top: 1px solid #222;">
         <div class="container">
-            <p style="color: var(--text-muted);">&copy; 2026 Educator.me. All rights reserved.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 2rem;">
+                <a href="#" class="logo" style="color: white; font-size: 2rem;">EDUCATOR.ME</a>
+                <p style="color: #666;">&copy; 2026 Educator.me. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#" style="color: #666;"><i data-lucide="instagram"></i></a>
+                    <a href="#" style="color: #666;"><i data-lucide="linkedin"></i></a>
+                    <a href="#" style="color: #666;"><i data-lucide="github"></i></a>
+                </div>
+            </div>
         </div>
     </footer>
 

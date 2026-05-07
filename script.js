@@ -50,13 +50,9 @@ const header = document.getElementById('header');
 
 window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
-        header.style.padding = '10px 0';
-        header.style.background = 'rgba(255, 255, 255, 0.95)';
-        header.style.boxShadow = '0 5px 20px rgba(0,0,0,0.05)';
+        header.classList.add('scrolled');
     } else {
-        header.style.padding = '0';
-        header.style.background = 'rgba(255, 255, 255, 0.8)';
-        header.style.boxShadow = 'none';
+        header.classList.remove('scrolled');
     }
 });
 
@@ -73,28 +69,4 @@ contactForm.addEventListener('submit', (e) => {
     contactForm.reset();
 });
 
-// Mobile menu CSS support (added dynamically via JS for convenience)
-const style = document.createElement('style');
-style.textContent = `
-    @media (max-width: 768px) {
-        .nav-links.active {
-            display: flex;
-            flex-direction: column;
-            position: absolute;
-            top: 80px;
-            left: 0;
-            width: 100%;
-            background: white;
-            padding: 2rem;
-            gap: 1.5rem;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-            animation: fadeInDown 0.3s ease;
-        }
-        
-        @keyframes fadeInDown {
-            from { opacity: 0; transform: translateY(-10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-    }
-`;
-document.head.appendChild(style);
+// Mobile menu CSS support - Moved to style.css for better maintenance.
